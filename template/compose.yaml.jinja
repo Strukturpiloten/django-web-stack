@@ -98,7 +98,7 @@ services:
     restart: unless-stopped
 
   rabbitmq:
-    image: docker.io/library/rabbitmq:4.3.8-management@sha256:d1150154e5bb43773513548d2b1f541bb6d63bb49377baf2e21de303c2c62bb3
+    image: docker.io/library/rabbitmq:4.3.8-management@sha256:8379d558577b24d4a4e543982102fd72707424862b3e0bb878fd3a90c346dc0e
     environment:
       RABBITMQ_DEFAULT_USER: ${RABBITMQ_USER:-localdemo}
       RABBITMQ_DEFAULT_PASS: ${RABBITMQ_PASSWORD:-localdemo}
